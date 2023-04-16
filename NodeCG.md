@@ -12,12 +12,16 @@ NodeCG 用の空フォルダを作成する
 ターミナル上で
 
 ```shell
-npx nodecg-cli setup
+npm install -g nodecg-cli
+```
+
+```shell
+nodecg setup --update
 ```
 
 を実行
 
-NodeCG installed と表示されたらインストール完了
+`NodeCG (バージョン名) installed` と表示されたらインストール完了
 
 ## 実行
 
@@ -26,7 +30,7 @@ NodeCG フォルダををターミナルで開く
 ターミナル上で
 
 ```shell
-npm start
+nodecg start
 ```
 
 表示された URL(デフォルトだと[http://localhost:9090](http://localhost:9090))をブラウザで開くと操作パネルが表示される
