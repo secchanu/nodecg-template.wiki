@@ -2,29 +2,35 @@
 
 ## 導入
 
-NodeCG フォルダをターミナルで開く
+NodeCG の bundles フォルダをターミナルで開く
 
 その後  
 使用するバンドルの Code から HTTPS の URL をコピー
 
 ![コードのクローン用URL](https://github.com/secchanu/nodecg-template/wiki/image/git_clone.png)
 
-インストール
+ダウンロード
 
 ```shell
-nodecg install --dev コピーしたURL
+git clone コピーしたURL
 ```
 
 ディレクトリの移動
 
 ```shell
-cd bundles/バンドル名
+cd バンドル名
+```
+
+依存関係のインストール
+
+```shell
+pnpm install
 ```
 
 ビルド
 
 ```shell
-npm run prod
+pnpm run build
 ```
 
 設定ファイルの生成
