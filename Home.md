@@ -4,14 +4,14 @@ Welcome to the nodecg-template wiki!
 
 ### 必須
 
-- [Node.js](https://nodejs.org/ja/)（LTS 版推奨）JavaScript 環境
+- [Node.js](https://nodejs.org/ja/)（LTS版推奨）JavaScript環境
 - [Git](https://git-scm.com/downloads) バージョン管理ツール
 
 ### 推奨
 
-- [pnpm](https://pnpm.io/) Node.js のパッケージマネージャー
+- [pnpm](https://pnpm.io/) Node.jsのパッケージマネージャー
 
-この wiki は pnpm が入ってる前提で書かれています  
+このwikiはpnpmが入ってる前提で書かれています  
 入っていない場合はコマンドの`pnpm`を`npm`に置き換えてください
 
 ## 目次

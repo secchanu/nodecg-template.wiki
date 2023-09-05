@@ -1,45 +1,44 @@
-※[[NodeCG]]の導入を先に済ませてください
+※[[NodeCGの導入|NodeCG#導入]]を先に済ませてください
 
 ## 導入
 
-NodeCG の bundles フォルダをターミナルで開く
+NodeCGのbundlesフォルダーをターミナルで開く
 
 その後  
-使用するバンドルの Code から HTTPS の URL をコピー
+使用するバンドルのCodeからHTTPSのURLをコピー
 
 ![コードのクローン用URL](https://github.com/secchanu/nodecg-template/wiki/image/git_clone.png)
 
 ダウンロード
 
-```shell
+```console
 git clone コピーしたURL
 ```
 
 ディレクトリの移動
 
-```shell
+```console
 cd バンドル名
 ```
 
 依存関係のインストール
 
-```shell
+```console
 pnpm install
 ```
 
 ビルド
 
-```shell
+```console
 pnpm run build
 ```
 
 設定ファイルの生成
 
-```shell
+```console
 nodecg defaultconfig
 ```
 
-nodecg フォルダ内の cfg フォルダに`バンドル名.json`が生成されるので
-必要に応じて変更する
+nodecgフォルダー内のcfgフォルダーに`バンドル名.json`が生成されるので必要に応じて変更する
 
-以後、[[NodeCG]]の実行を行うことで使用できる
+以後、[[NodeCGの実行|NodeCG#実行]]を行うことで使用できる
