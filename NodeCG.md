@@ -2,26 +2,23 @@
 
 ## 導入
 
+※2回目以降は [実行](#実行) からでOK
+
 NodeCG用の空フォルダーを作成する
 
 上で作成したフォルダーをターミナルで開く  
-（Windows11: 上で作ったフォルダーを右クリックして`ターミナルで開く`を選択）  
-（Windows: エクスプローラーで上で作ったフォルダーを開いてアドレスバーに`cmd`と入力してEnter）  
-（Mac: 上で作ったフォルダーを右クリックして`フォルダにに新規ターミナル`を選択）
+（Windows: 上で作ったフォルダーを右クリックして`ターミナルで開く`を選択）  
+（Mac: 上で作ったフォルダーを右クリックして`フォルダに新規ターミナル`を選択）
 
 ターミナル上で
 
 ```console
-npm install -g nodecg-cli
-```
-
-```console
-nodecg setup --update
+pnpm dlx nodecg-cli setup --update
 ```
 
 を実行
 
-`NodeCG (バージョン名) installed` と表示されたらインストール完了
+しばらく待って `NodeCG (バージョン名) installed to インストール先` と表示されたらインストール完了
 
 ## 実行
 
@@ -30,7 +27,7 @@ NodeCGフォルダーををターミナルで開く
 ターミナル上で
 
 ```console
-nodecg start
+pnpm dlx nodecg-cli start
 ```
 
 表示されたURL(デフォルトだと[http://localhost:9090](http://localhost:9090))をブラウザで開くと操作パネルが表示される
