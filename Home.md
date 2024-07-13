@@ -11,7 +11,7 @@ Welcome to the nodecg-template wiki!
 Git
 
 ```console
-git --version
+git -v
 ```
 
 Node.js
