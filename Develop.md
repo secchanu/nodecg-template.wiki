@@ -62,3 +62,9 @@ NodeCGの実行
 ```console
 pnpm start
 ```
+
+## 参考
+
+- [What is NodeCG? | NodeCG](https://www.nodecg.dev/ja/docs/what-is-nodecg)
+- [JSON Schema - Creating your first schema](https://json-schema.org/learn/getting-started-step-by-step)
+- [React Reference Overview – React](https://react.dev/reference/react)
