@@ -30,4 +30,5 @@ NodeCGフォルダーををターミナルで開く
 pnpm dlx nodecg-cli start
 ```
 
-表示されたURL(デフォルトだと[http://localhost:9090](http://localhost:9090))をブラウザで開くと操作パネルが表示される
+表示されたURL(デフォルトだと[http://localhost:9090](http://localhost:9090))をブラウザで開くとダッシュボードが表示される
+右上（縮小表示の場合、左上のメニュー）にある目のマークのGRAPHICSをクリックするとグラフィックスパネルが表示される

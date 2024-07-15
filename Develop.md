@@ -10,7 +10,7 @@
   │  │  ├─common/ #共通のコンポーネントや関数を入れる用
   │  │  ├─dashboard/ #この中の*.tsxがダッシュボードとしてビルドされる
   │  │  ├─graphics/ #この中の*.tsxがグラフィックスとしてビルドされる
-  │  │  └─use-replicant.ts #Replicantを使うためのカスタムフック
+  │  │  └─use-replicant.ts #Replicantを使うためのカスタムフックuseRep
   │  ├─extension/ #この中のindex.tsが拡張機能としてビルドされる
   │  └─nodecg/
   │     ├─generated/ #schemasから生成された型定義が入る
